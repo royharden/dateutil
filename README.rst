@@ -1,6 +1,9 @@
 dateutil - powerful extensions to datetime
 ==========================================
 
+Portfolio study: `Synthetic UTC recurrence plan <studies/dateutil-recurrence-plan/README.md>`_.
+It shows how to produce one to three daily UTC timestamps with ``rrule``.
+
 |pypi| |support| |licence|
 
 |gitter| |readthedocs|
